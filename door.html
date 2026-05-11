@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Title</title>
+
+<style>
+    @import url('https://fonts.cdnfonts.com/css/lucida-unicode-calligraphy');
+
+
+    h5 {font-size: 16px;
+  font-family: 'Lucida Unicode Calligraphy', sans-serif;
+  color: rgb(71, 54, 14);
+  text-shadow: 0.5px 0.5px 0cm rgb(0, 0, 0,0.25);}
+ 
+h6 { font-size: 9px;
+  font-family: 'Lucida Unicode Calligraphy', sans-serif;
+  color: rgb(71, 54, 14);
+  text-shadow: 0.5px 0.5px 0cm rgb(0, 0, 0,0.25);}
+    html, body{
+  height:100%;
+  margin:0;
+}
+
+body{
+  position:relative;
+  background-image:url("patt1.webp");
+  background-size:180px 200px;
+  background-repeat:repeat;
+  overflow:hidden;
+}
+
+/* CENTER THE PLATE */
+.plate{
+  position:absolute;
+  top:60px;                 /* distance from top */
+  left:50%;
+  transform:translateX(-50%);
+
+  text-align:center;
+  padding:15px;
+  width:280px;
+
+  background:rgb(202, 194, 126);
+  border:6px ridge rgb(235, 207, 115);
+  border-radius:2px;
+  box-shadow: inset 2px 2px 20px rgba(148,126,66,0.731);
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.plate:hover{
+  background-color:rgb(165,148,90);
+  color:rgb(71,54,14);
+}
+
+/* Door bottom center */
+img{
+  position:absolute;
+  bottom:0;
+  left:50%;
+  transform:translateX(-50%);
+  width:250px;
+  height:auto;
+}
+
+/* Bottom bar */
+.navbar{
+  position:fixed;
+  bottom:0;
+  width:100%;
+  height:20px;
+  background:#8f826b;
+}
+</style>
+</head>
+
+<body>
+<a href="test.html">
+<div class="plate">
+  <h5>Welcome to Web Gallery</h5>
+  
+</div></a>
+
+<a href="test.html">
+  <img src="door2.webp" alt="Alien door">
+</a>
+
+<div class="navbar"></div>
+
+</body>
+</html>
